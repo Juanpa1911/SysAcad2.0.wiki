@@ -1,1 +1,1 @@
-sidebar
+Indice del proyecto
