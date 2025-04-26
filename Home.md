@@ -1,2 +1,4 @@
-Esta wiki funcionara para documentar el trabajo de desarrollo de software
-> Comentario para los chicos y la ana: Esta pagina tiene que quedar con el nombre home, ya trate de eliminarla varias veces y vuelve a crearse. Parece que es obligatorio que quede una pagina con este nombre
+# Introducción
+El sysacad es una cagada, todos lo sabemos, esta todo arcaico, diseñado como si estuvieramos en 1995 (al menos eso era la interfaz grafica hace unos meses, pero un Ferrari es lo que es por su motor, no su carcasa bonita). No recuerdo si fue la primera clase, pero de la nada uno sugirió que el proyecto a realizar durante la materia sea rehacer el sysacad pero bien hecho (como si 20 grupos de alumnos que no desarrollaron software en su vida pudieran hacerlo mejor), por eso ahora tenemos la tarea de crear un nuevo sysacad con framework usado para crear aplicaciones.
+
+Por eso no se a quien se le habra ocurrido pero es un forro con todas las letras.
