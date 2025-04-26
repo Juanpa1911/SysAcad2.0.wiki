@@ -8,3 +8,4 @@ En la clase del 23 de abril comenzamos a trabajar con los testeos de la clase **
   <img src="https://github.com/user-attachments/assets/74b428d1-8392-4761-b70d-a32090da42be" alt="Clases desarrolladas esa clase" />
 </div>
 
+> Esta explicado de forma muy pobre. No recuerdo con detalle como era que lo hicimos. Pero si alguien quiere ampliar es bienvenido. Otra cosa, cual es el objetivo de modelar las clases?
