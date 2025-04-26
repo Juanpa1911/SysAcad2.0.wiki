@@ -1,1 +1,2 @@
-Welcome to the SysAcad2.0 wiki!
+Esta wiki funcionara para documentar el trabajo de desarrollo de software
+> Comentario para los chicos y la ana: Esta pagina tiene que quedar con el nombre home, ya trate de eliminarla varias veces y vuelve a crearse. Parece que es obligatorio que quede una pagina con este nombre
