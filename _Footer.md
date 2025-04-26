@@ -1,1 +1,1 @@
-Hola
+Si tienen mas data que me puedan pasar para ir documentando aca haganlo por favor, estoy algo perdido aun sobre las clases pasadas
