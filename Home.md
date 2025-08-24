@@ -1,4 +1,2 @@
 # Introducción
-El sysacad es una cagada, todos lo sabemos, esta todo arcaico, diseñado como si estuvieramos en 1995 (al menos eso era la interfaz grafica hace unos meses, pero un Ferrari es lo que es por su motor, no su carcasa bonita). No recuerdo si fue la primera clase, pero de la nada uno sugirió que el proyecto a realizar durante la materia sea rehacer el sysacad pero bien hecho (como si 20 grupos de alumnos que no desarrollaron software en su vida pudieran hacerlo mejor), por eso ahora tenemos la tarea de crear un nuevo sysacad con framework usado para crear aplicaciones.
-
-Por eso no se a quien se le habra ocurrido pero es un forro con todas las letras.
+El proyecto SysAcad 2.0 es un intento por parte de los estudiantes de recrear el Sistema de Gestion Academica de la facultad como trabajo de la materia Desarrollo de Software, en esta wiki vamos a documentar cosas importantes del proyecto para no perder la noción de uso o instalación de ciertos requerimientos para el correcto desarrollo, testeo y funcionamiento del programa.
